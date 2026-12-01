@@ -1445,7 +1445,7 @@ export default function ApplyPage() {
                   </div>
                   <p className="text-gray-600 mb-10 mx-auto leading-[1.7] text-[1rem]">
                     The cohort lists are published on this Portal on{" "}
-                    <strong className="text-gray-900">30 November 2026</strong>.
+                    <strong className="text-gray-900">6 December 2026</strong>.
                     You will receive further updates from the Export Cell via
                     email.
                   </p>

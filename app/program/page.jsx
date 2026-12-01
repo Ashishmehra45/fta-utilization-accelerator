@@ -59,7 +59,7 @@ export default function ProgrammePage() {
       color: "#b45309",
       bgLight: "rgba(180, 83, 9, 0.05)",
       title: "The rule of origin and its proof",
-      dates: "11 December 2026 to 7 January 2027",
+      dates: "16 December 2026 to 7 January 2027",
       opensWith: "The Origin Questionnaire: the bill of materials for the chosen product, the imported inputs and their value, the ex-works and FOB price, the suppliers of Indian inputs, the records the firm keeps, the digital signature linked to the IEC.",
       sessions: [
         { num: "3", date: "Thu, 17 Dec", title: "Does your product qualify", desc: "Wholly obtained goods; change in tariff classification; value content by the build-up and build-down methods; tolerance; cumulation; the textile, chemical and food rules; the cost sheet; supplier declarations for Indian inputs; what does not confer origin." },
@@ -151,7 +151,7 @@ export default function ProgrammePage() {
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               {[
                 { icon: <Users size={22} />, title: "Cohort", desc: "80 firms in four sector tracks of 20: engineering & auto, pharma, agriculture & food, textiles & apparel." },
-                { icon: <Calendar size={22} />, title: "Dates", desc: "1 Dec 2026 to 28 Feb 2027. Orientation on 1 Dec; sessions on Thursdays, 10-11:30 AM. Break: 24 Dec - 6 Jan." },
+                { icon: <Calendar size={22} />, title: "Dates", desc: "6 Dec 2026 to 28 Feb 2027. Orientation on 6 Dec; sessions on Thursdays, 10-11:30 AM. Break: 24 Dec - 6 Jan." },
                 { icon: <Video size={22} />, title: "Sessions", desc: "Eight 90-min sessions. 1-6 & 8 online; Session 7 (Pitch Day) in person at Indore." },
                 { icon: <Phone size={22} />, title: "One-to-one calls", desc: "One 30-min call with your Export Cell officer in each phase for personalized review and prep." },
                 { icon: <FileQuestion size={22} />, title: "Questionnaires & Tools", desc: "Each phase opens with a 10-min questionnaire and closes with a custom tool built from your answers." },

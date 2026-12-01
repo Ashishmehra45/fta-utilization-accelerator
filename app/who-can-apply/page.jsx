@@ -179,7 +179,7 @@ export default function EligibilityPage() {
 
                   <div className="p-6 rounded-3xl bg-white/10 border border-white/20 backdrop-blur-sm">
                     <p className="text-white mb-0 text-[0.95rem] leading-[1.6]">
-                      <strong className="text-[#002A54]">Waitlist Guarantee:</strong> Firms not placed in cohort 1 go on the waiting list and are offered a seat in cohort 2 (October 2027) without applying again. Cohort lists are published on <strong>30 November 2026</strong>.
+                      <strong className="text-[#002A54]">Waitlist Guarantee:</strong> Firms not placed in cohort 1 go on the waiting list and are offered a seat in cohort 2 (October 2027) without applying again. Cohort lists are published on <strong>6 December 2026</strong>.
                     </p>
                   </div>
                 </ScrollReveal>
@@ -291,7 +291,7 @@ export default function EligibilityPage() {
             <ScrollReveal direction="up" className="mx-auto max-w-[800px]">
               <h2 className="font-black text-white mb-6 text-[2.5rem] tracking-[-0.5px]">Ready to enroll?</h2>
               <p className="text-white/70 mb-10 text-[1.1rem] leading-[1.8]">
-                Ensure you meet the four conditions and commit to the timeline before submitting your application. Enrolment closes firmly on 30 November 2026.
+                Ensure you meet the four conditions and commit to the timeline before submitting your application. Enrolment closes firmly on 6 December 2026.
               </p>
               
               <div className="flex flex-col sm:flex-row justify-center gap-4">

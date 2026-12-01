@@ -240,7 +240,7 @@ export default function App() {
                 {
                   icon: <Clock size={20} className="text-white" />,
                   label: "12 Weeks",
-                  sub: "1 Dec '26 - 28 Feb '27",
+                  sub: "7 Dec '26 - 28 Feb '27",
                 },
                 {
                   icon: <Building2 size={20} className="text-white" />,
@@ -264,7 +264,7 @@ export default function App() {
                 },
                 {
                   icon: <CalendarOff size={20} className="text-white" />,
-                  label: "30 Nov 2026",
+                  label: "6 Dec 2026",
                   sub: "Enrolment Closes",
                 },
               ].map((card, idx) => (
@@ -545,7 +545,7 @@ export default function App() {
                 },
                 {
                   num: "Phase 2",
-                  time: "11 Dec - 7 Jan",
+                  time: "16 Dec - 7 Jan",
                   title: "The rule of origin and its proof",
                   action:
                     "Origin Questionnaire. Does the product qualify: cost sheet, rule, supplier declarations. Proof: Trade Connect, self-declaration or agency cert.",
@@ -896,7 +896,7 @@ export default function App() {
                       Ready to accelerate?
                     </h4>
                     <p className="text-blue-200 font-medium mb-8">
-                      Enrolment closes 30 November 2026.
+                      Enrolment closes 6 December 2026.
                     </p>
 
                     <Link
