@@ -240,7 +240,7 @@ export default function App() {
                 {
                   icon: <Clock size={20} className="text-white" />,
                   label: "12 Weeks",
-                  sub: "  77 Dec '26 - 28 Feb '27",
+                  sub: "  7 Dec '26 - 28 Feb '27",
                 },
                 {
                   icon: <Building2 size={20} className="text-white" />,
