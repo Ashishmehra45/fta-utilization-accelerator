@@ -9,7 +9,7 @@ import {
   Mail, Phone, MapPin
 } from "lucide-react";
 
-const API_BASE = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000/api";
+import  { API_BASE } from "../../utils/api";
 
 export default function AdminDashboard() {
   const [activeTab, setActiveTab] = useState("applications"); // "applications" | "participants" | "queries"
