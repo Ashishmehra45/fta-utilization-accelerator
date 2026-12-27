@@ -113,7 +113,7 @@ export default function CohortAuthPage() {
         </div>
 
         <div className="text-xs text-white/60">
-          © {new Date().getFullYear()} MP Industrial Development Corporation (MPIDC)
+           MP Industrial Development Corporation (MPIDC)
         </div>
       </div>
 
