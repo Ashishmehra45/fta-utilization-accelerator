@@ -4,8 +4,7 @@ import React, { useState, useEffect } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { ArrowLeft, Loader2, Eye, EyeOff } from "lucide-react";
-
-const API_BASE = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000/api";
+import { API_BASE } from "../../utils/api";
 
 export default function CohortAuthPage() {
   const router = useRouter();
@@ -80,7 +79,7 @@ export default function CohortAuthPage() {
 
       localStorage.setItem("cohort_token", data.token);
       localStorage.setItem("cohort_user", JSON.stringify(data.participant));
-      router.push("/cohort/dashboard");
+      router.push("/cohort-dashboard");
     } catch {
       setError("Server error. Please try again.");
       setLoading(false);
@@ -113,7 +112,7 @@ export default function CohortAuthPage() {
         </div>
 
         <div className="text-xs text-white/60">
-           MP Industrial Development Corporation (MPIDC)
+          MP Industrial Development Corporation (MPIDC)
         </div>
       </div>
 
