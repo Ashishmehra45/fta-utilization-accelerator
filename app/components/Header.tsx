@@ -11,17 +11,17 @@ import { label } from "framer-motion/client";
 export default function Header() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
-  const navLinks = [
-    { label: "Home", path: "/home" },
-    { label: "Programme", path: "/program" },
-    { label: "Sectors", path: "/sectors" },
-    { label: "Who Can Apply", path: "/who-can-apply" },
-    { label: "Apply Now", path: "/apply" },
-    { label: "FAQ", path: "/FAQs" },
-    // {label: "Partner", path: "/partners" },
-    { label: "FTA Tool", path: "https://ftatool.mptradeportal.org/" },
-    { label: "Contact Us", path: "/contact" } 
-  ];
+ const navLinks = [
+  { label: "Home", path: "/home" },
+  { label: "Programme", path: "/program" },
+  { label: "Sectors", path: "/sectors" },
+  { label: "Who Can Apply", path: "/who-can-apply" },
+  { label: "Cohort", path: "/cohort-dashboard" }, // 🔥 NEW COHORT LINK
+  { label: "Apply Now", path: "/apply" },
+  { label: "FAQ", path: "/FAQs" },
+  { label: "FTA Tool", path: "https://ftatool.mptradeportal.org/" },
+  { label: "Contact Us", path: "/contact" }
+];
 
   const mainDesktopLinks = navLinks.filter(link => link.label !== "Apply Now");
 
